@@ -1,0 +1,126 @@
+/* ARVIQUE design tokens. Dark is the default; light is optional via [data-theme="light"]. */
+:root {
+  color-scheme: dark;
+
+  /* Surfaces */
+  --bg: #101326;
+  --bg-2: #141832;
+  --surface: #1c2038;
+  --surface-2: #232949;
+  --header-bg: rgba(16, 19, 38, .78);
+  --menu-bg: #101326;
+  --footer-bg: #0c0e1d;
+  --marquee-bg: rgba(14, 17, 34, .6);
+  --card-bg: linear-gradient(160deg, rgba(35, 41, 73, .85), rgba(24, 28, 52, .92));
+  --panel-bg: linear-gradient(115deg, #1b1f3d, #141832 70%);
+
+  /* Text */
+  --text: #f1f0fa;
+  --text-strong: #ffffff;
+  --muted: #a4a7bd;
+  --dim: #8388a6;
+
+  /* Accents: Violet leads, Cyan is used sparingly */
+  --accent: #8275f5;
+  --accent-strong: #6b5ce6;
+  --accent-2: #72c9dc;
+  --on-accent: #ffffff;
+  --accent-soft: rgba(130, 117, 245, .14);
+  --accent-line: rgba(130, 117, 245, .42);
+  --accent-glow: rgba(130, 117, 245, .5);
+  --grad-text: linear-gradient(100deg, #f4f2ff 4%, #b9b1ff 52%, #8275f5 100%);
+
+  /* Lines and depth */
+  --line: rgba(164, 167, 189, .16);
+  --line-strong: rgba(164, 167, 189, .32);
+  --dots: rgba(164, 167, 189, .1);
+  --shadow: 0 18px 40px rgba(0, 0, 0, .35);
+  --noise-opacity: .025;
+
+  /* Hero */
+  --hero-bg: radial-gradient(ellipse at 76% 42%, rgba(130, 117, 245, .17), transparent 40%), linear-gradient(180deg, #101326, #12162b);
+  --orb-core: radial-gradient(circle at 32% 27%, #f1edff 0, #b9b0ff 5%, #8275f5 17%, #43359e 38%, #1b1747 66%, #0a0920 80%);
+  --orb-shadow: inset -17px -22px 35px rgba(0, 0, 0, .65), inset 9px 8px 23px rgba(210, 200, 255, .5), 0 0 50px rgba(130, 117, 245, .5), 0 0 120px rgba(110, 92, 230, .28);
+  --orb-halo: radial-gradient(circle, rgba(130, 117, 245, .17), rgba(80, 66, 190, .07) 48%, transparent 72%);
+  --orb-line: rgba(160, 148, 255, .3);
+  --orb-spark: #cfc8ff;
+  --particle: 170, 154, 255;
+  --glass-bg: linear-gradient(145deg, rgba(255, 255, 255, .16), rgba(255, 255, 255, .03));
+  --glass-line: rgba(255, 255, 255, .2);
+  --glass-ink: #ddd8ff;
+  --glass-card: rgba(22, 26, 52, .68);
+
+  /* Cosmos (persistent background) */
+  --cosmos-a: rgba(130, 117, 245, .17);
+  --cosmos-b: rgba(114, 201, 220, .075);
+
+  /* Code tile */
+  --code-dim: #6b7194;
+  --code-key: #a79dff;
+  --code-fn: #7fe0c4;
+  --code-text: #c7c9e0;
+
+  /* Project identities (kept in both themes) */
+  --emerald: #63dfbc;
+  --azure: #3fb2ff;
+  --warn: #e2b86c;
+  --ok: #58c99a;
+
+  /* Type */
+  --mono: "IBM Plex Mono", ui-monospace, monospace;
+  --display: "Space Grotesk", system-ui, sans-serif;
+  --body: "Inter", system-ui, sans-serif;
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+
+  --bg: #f5f4fc;
+  --bg-2: #ecebf8;
+  --surface: #ffffff;
+  --surface-2: #f0eefb;
+  --header-bg: rgba(245, 244, 252, .82);
+  --menu-bg: #f5f4fc;
+  --footer-bg: #e9e7f6;
+  --marquee-bg: rgba(255, 255, 255, .6);
+  --card-bg: linear-gradient(160deg, #ffffff, #f3f1fd);
+  --panel-bg: linear-gradient(115deg, #ffffff, #efedfb 70%);
+
+  --text: #171a31;
+  --text-strong: #0d0f22;
+  --muted: #4f5373;
+  --dim: #666a8a;
+
+  --accent: #6a5ae8;
+  --accent-strong: #5646d6;
+  --accent-2: #157d96;
+  --accent-soft: rgba(106, 90, 232, .1);
+  --accent-line: rgba(106, 90, 232, .4);
+  --accent-glow: rgba(106, 90, 232, .3);
+  --grad-text: linear-gradient(100deg, #171a31 4%, #5646d6 58%, #7a6cf2 100%);
+
+  --line: rgba(30, 35, 90, .13);
+  --line-strong: rgba(30, 35, 90, .26);
+  --dots: rgba(60, 60, 140, .12);
+  --shadow: 0 18px 40px rgba(60, 50, 140, .14);
+  --noise-opacity: .02;
+
+  --hero-bg: radial-gradient(ellipse at 76% 42%, rgba(106, 90, 232, .15), transparent 42%), linear-gradient(180deg, #f5f4fc, #eeecfa);
+  --orb-shadow: inset -17px -22px 35px rgba(0, 0, 0, .55), inset 9px 8px 23px rgba(210, 200, 255, .5), 0 18px 60px rgba(106, 90, 232, .4), 0 0 90px rgba(106, 90, 232, .2);
+  --orb-halo: radial-gradient(circle, rgba(106, 90, 232, .16), rgba(106, 90, 232, .05) 48%, transparent 72%);
+  --orb-line: rgba(106, 90, 232, .3);
+  --orb-spark: #7a6cf2;
+  --particle: 106, 90, 232;
+  --glass-bg: linear-gradient(145deg, rgba(255, 255, 255, .9), rgba(255, 255, 255, .45));
+  --glass-line: rgba(106, 90, 232, .25);
+  --glass-ink: #5646d6;
+  --glass-card: rgba(255, 255, 255, .78);
+
+  --cosmos-a: rgba(106, 90, 232, .11);
+  --cosmos-b: rgba(21, 125, 150, .07);
+
+  --code-dim: #8a8fb0;
+  --code-key: #5646d6;
+  --code-fn: #0f8a6c;
+  --code-text: #2c3050;
+}
